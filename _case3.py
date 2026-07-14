@@ -1,0 +1,1 @@
+print('Albert Einstein once said:\n"I have no special talent, I am only passionatly curious."')
